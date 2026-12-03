@@ -29,6 +29,12 @@ Your pocket camera. Tap a widget button, the photo is taken, and the camera app 
 | **Settings on the widget** | Autofocus on or off, brightness (EV) up or down, flash on or off, and a diagnostics button that copies a full report you can paste to the developer. |
 | **Counts and log** | Small text under the buttons shows how many photos and videos you have made, with a live log of actions under that. |
 
+## Screenshots
+
+![Illustration of the six PocketLens widgets on the home screen](screenshots/widgets-illustration.webp)
+
+Illustration of the six widgets on the home screen.
+
 ## Download
 
 **[Download PocketLens v2.8 (APK, 71 KB)](https://github.com/jordanalbiar/pocketlens-apk/raw/main/cover-camera-v2.8.apk)**
